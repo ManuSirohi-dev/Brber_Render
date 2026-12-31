@@ -56,7 +56,15 @@ import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase
 import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {getFirestore,doc,setDoc,updateDoc,collection,query,where,onSnapshot,writeBatch,getDoc,deleteDoc} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 /* PASTE your Firebase web app config here (Firebase console > Project settings > Your apps) */
-const firebaseConfig={apiKey:"PASTE_API_KEY",authDomain:"PASTE_PROJECT.firebaseapp.com",projectId:"PASTE_PROJECT_ID",appId:"PASTE_APP_ID"};
+const firebaseConfig = {
+  apiKey: "AIzaSyC1EYmqJ-l77PMn76n7Ch52QZPw0LYLPZo",
+  authDomain: "barber-6a88c.firebaseapp.com",
+  projectId: "barber-6a88c",
+  storageBucket: "barber-6a88c.firebasestorage.app",
+  messagingSenderId: "1049205326246",
+  appId: "1:1049205326246:web:e294c7a71f5dce7ce90f67",
+  measurementId: "G-R15JDE92XJ"
+};
 const SAMPLE=[["Men’s Haircut",150,30],["Kids Haircut",100,20],["Beard Trimming",80,15],["Haircut + Beard",200,40],["Hair Shaving",60,15],["Hair Styling",150,30],["Hair Colouring",500,60],["Hair Spa",600,60],["Head Massage",150,20],["Facial",400,45]];
 const app=document.getElementById('app');
 let db=null,uid=null,authName='',auth=null,fs=null,role='customer',barbers=[],bookings=[],slots=[],coupons=[],live=[],loaded={b:false,k:false,s:false};
